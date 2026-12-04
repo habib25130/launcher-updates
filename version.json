@@ -1,0 +1,9 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1",
+  "notes": {
+    "ar": ["واجهة «حول التطبيق» الجديدة", "صف التحديثات"],
+    "fr": ["Nouvel écran « À propos »", "Ligne des mises à jour"],
+    "en": ["New About screen", "Updates row"]
+  }
+}
